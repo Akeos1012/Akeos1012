@@ -8,4 +8,4 @@ I'm an **aspiring Software Engineer** who enjoys combining **creativity and tech
 * 🌱 Currently learning and improving my skills in **Software Engineering & AI**
 * 🛠️ Tools I use: **Python, Java, C, PHP, JavaScript, HTML, CSS, SQL, Git & GitHub**
 * 🎨 Interested in combining **artistic creativity with programming**
-* 📫 How to reach me: **[Linkedin]([https://github.com/](https://www.linkedin.com/in/steaven-john-bragat-4326ab365/))**
+* 📫 How to reach me: **[Linkedin]([https://github.com/](https://www.linkedin.com/in/steaven-john-bragat-4326ab365/)**
